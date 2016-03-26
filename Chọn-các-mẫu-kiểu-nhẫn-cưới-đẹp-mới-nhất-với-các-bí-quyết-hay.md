@@ -20,7 +20,7 @@ Bỏ qua nhẫn đính hôn
 
 Chắc hẳn bạn xem phim ảnh cũng thấy trước khi kết hôn người con trai sẽ mua tặng người con gái một chiếc nhẫn vàng được gắn kim cương lấp lánh phải không nào? Không chỉ là trên phim ảnh mà điều này cũng diễn ra rất nhiều ở ngoài đời thực. Thế nhưng điều đó chỉ nên dành cho những người giàu có mà thôi.
 
-![Nhẫn cặp bạc](www.googledrive.com/host/0B0xPSq8n-UDgX2M1al82NlNmTzA/nhan-cap-bac-NCB25.jpg)
+![Nhẫn cặp bạc](https://7b34349372dce703f3043e29e7168380bf2a7c83-www.googledrive.com/host/0B0xPSq8n-UDgX2M1al82NlNmTzA/nhan-cap-bac-NCB25.jpg)
 
 Nhẫn đính hôn suy cho cùng cũng chỉ là vật đính ước. Khi người con trai trao tặng mà người con gái chấp nhận thì điều đó cũng đồng nghĩa là họ đồng ý để chờ đợi nhau cho đến khi diễn ra lễ cưới. Vậy, nếu như bạn cũng muốn đính ước với cô gái mà mình thương thì có thể chọn một đôi [Nhẫn cặp bạc](http://gnj.vn/danh-muc/Nhan-cap-bac-213.html) khi không đủ điều kiện.
 
