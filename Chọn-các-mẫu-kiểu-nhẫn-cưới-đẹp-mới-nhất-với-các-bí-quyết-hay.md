@@ -3,7 +3,7 @@
 
 Và vì lẽ đó nên ai trong chúng ta cũng đều mong muốn có được một lễ cưới thật trang hoàng và lộng lẫy. Đặc biệt nhất và cũng là điều được chờ đợi nhất có lẽ là khoảnh khắc cô dâu – chú rể trao cho nhau chiếc nhẫn với giao ước sẽ sống hạnh phúc bên nhau trọn đời. Đó là lý do mà chúng ta đều mong muốn có được một cặp nhẫn đẹp nhất bởi đó sẽ là kỷ vật theo cùng chúng ta trong suốt chặng đường còn lại.
 
-![Nhẫn cưới](www.googledrive.com/host/0B0xPSq8n-UDgX2M1al82NlNmTzA/nhan-cuoi.jpg)
+![Nhẫn cưới](https://7b34349372dce703f3043e29e7168380bf2a7c83-www.googledrive.com/host/0B0xPSq8n-UDgX2M1al82NlNmTzA/nhan-cuoi.jpg)
 
 Thế nhưng, vấn đề là không phải ai cũng có đủ khả năng tài chính để có thể chọn các mẫu kiểu [Nhẫn cưới](http://gnj.vn/danh-muc/Nhan-cuoi-232.html) đẹp mới nhất như mình mong muốn. Đó là một bài toán khó đối với nhiều người. Vậy thì phải làm thế nào để mỗi chúng ta – những người không dư giả ngân sách có thể mua được một đôi nhẫn cưới thật ưng ý? Nếu như bạn đang cần câu trả lời thì hãy nghe những bật mí các bí quyết chọn nhẫn đẹp và tiết kiệm dưới đây nhé!
 
@@ -36,7 +36,7 @@ Không quá cầu kỳ trong kiểu dáng
 
 Có thể bạn không biết, nhẫn mang kiểu dáng cầu kỳ thì giá càng cao bởi lẽ đó là tiền công chế tác của các thợ kim hoàn. Vậy nên hãy chọn kiểu dáng đơn giản nhất có thể, nhưng tất nhiên thì bạn cũng phải cảm thấy thích bởi vì đó là kỷ vật tình yêu của hai người, minh chứng cho tình yêu đôi lứa đã đơm hoa kết trái và là giao ước rằng hai bạn sẽ là của nhau đến suốt cuộc đời. Đương nhiên nếu như chọn [Nhẫn đính hôn](http://gnj.vn/danh-muc/Nhan-nu-218.html) thì cũng nên như vậy.
 
-![Nhẫn đính hôn](www.googledrive.com/host/0B0xPSq8n-UDgX2M1al82NlNmTzA/nhan-dinh-hon-N52.jpg )
+![Nhẫn đính hôn](https://7b34349372dce703f3043e29e7168380bf2a7c83-www.googledrive.com/host/0B0xPSq8n-UDgX2M1al82NlNmTzA/nhan-dinh-hon-N52.jpg)
 
 Chọn đúng thương hiệu
 
