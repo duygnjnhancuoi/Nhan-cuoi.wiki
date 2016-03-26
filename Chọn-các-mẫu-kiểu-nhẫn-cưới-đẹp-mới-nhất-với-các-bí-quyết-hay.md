@@ -5,7 +5,7 @@ Và vì lẽ đó nên ai trong chúng ta cũng đều mong muốn có được 
 
 ![Nhẫn cưới](https://7b34349372dce703f3043e29e7168380bf2a7c83-www.googledrive.com/host/0B0xPSq8n-UDgX2M1al82NlNmTzA/nhan-cuoi.jpg)
 
-Thế nhưng, vấn đề là không phải ai cũng có đủ khả năng tài chính để có thể chọn các mẫu kiểu [Nhẫn cưới](http://gnj.vn/danh-muc/Nhan-cuoi-232.html) đẹp mới nhất như mình mong muốn. Đó là một bài toán khó đối với nhiều người. Vậy thì phải làm thế nào để mỗi chúng ta – những người không dư giả ngân sách có thể mua được một đôi nhẫn cưới thật ưng ý? Nếu như bạn đang cần câu trả lời thì hãy nghe những bật mí các bí quyết chọn nhẫn đẹp và tiết kiệm dưới đây nhé!
+Thế nhưng, vấn đề là không phải ai cũng có đủ khả năng tài chính để có thể chọn các mẫu kiểu **[Nhẫn cưới](http://gnj.vn/danh-muc/Nhan-cuoi-232.html)** đẹp mới nhất như mình mong muốn. Đó là một bài toán khó đối với nhiều người. Vậy thì phải làm thế nào để mỗi chúng ta – những người không dư giả ngân sách có thể mua được một đôi nhẫn cưới thật ưng ý? Nếu như bạn đang cần câu trả lời thì hãy nghe những bật mí các bí quyết chọn nhẫn đẹp và tiết kiệm dưới đây nhé!
 
 Chuẩn bị trước ngân sách
 
@@ -22,7 +22,7 @@ Chắc hẳn bạn xem phim ảnh cũng thấy trước khi kết hôn người 
 
 ![Nhẫn cặp bạc](https://7b34349372dce703f3043e29e7168380bf2a7c83-www.googledrive.com/host/0B0xPSq8n-UDgX2M1al82NlNmTzA/nhan-cap-bac-NCB25.jpg)
 
-Nhẫn đính hôn suy cho cùng cũng chỉ là vật đính ước. Khi người con trai trao tặng mà người con gái chấp nhận thì điều đó cũng đồng nghĩa là họ đồng ý để chờ đợi nhau cho đến khi diễn ra lễ cưới. Vậy, nếu như bạn cũng muốn đính ước với cô gái mà mình thương thì có thể chọn một đôi [Nhẫn cặp bạc](http://gnj.vn/danh-muc/Nhan-cap-bac-213.html) khi không đủ điều kiện.
+Nhẫn đính hôn suy cho cùng cũng chỉ là vật đính ước. Khi người con trai trao tặng mà người con gái chấp nhận thì điều đó cũng đồng nghĩa là họ đồng ý để chờ đợi nhau cho đến khi diễn ra lễ cưới. Vậy, nếu như bạn cũng muốn đính ước với cô gái mà mình thương thì có thể chọn một đôi **[Nhẫn cặp bạc](http://gnj.vn/danh-muc/Nhan-cap-bac-213.html)** khi không đủ điều kiện.
 
 Chọn thời điểm tốt để mua nhẫn
 
@@ -34,7 +34,7 @@ Có thể bạn nghĩ đeo vàng ta sẽ bền bỉ và son sắt hơn nhưng th
 
 Không quá cầu kỳ trong kiểu dáng
 
-Có thể bạn không biết, nhẫn mang kiểu dáng cầu kỳ thì giá càng cao bởi lẽ đó là tiền công chế tác của các thợ kim hoàn. Vậy nên hãy chọn kiểu dáng đơn giản nhất có thể, nhưng tất nhiên thì bạn cũng phải cảm thấy thích bởi vì đó là kỷ vật tình yêu của hai người, minh chứng cho tình yêu đôi lứa đã đơm hoa kết trái và là giao ước rằng hai bạn sẽ là của nhau đến suốt cuộc đời. Đương nhiên nếu như chọn [Nhẫn đính hôn](http://gnj.vn/danh-muc/Nhan-nu-218.html) thì cũng nên như vậy.
+Có thể bạn không biết, nhẫn mang kiểu dáng cầu kỳ thì giá càng cao bởi lẽ đó là tiền công chế tác của các thợ kim hoàn. Vậy nên hãy chọn kiểu dáng đơn giản nhất có thể, nhưng tất nhiên thì bạn cũng phải cảm thấy thích bởi vì đó là kỷ vật tình yêu của hai người, minh chứng cho tình yêu đôi lứa đã đơm hoa kết trái và là giao ước rằng hai bạn sẽ là của nhau đến suốt cuộc đời. Đương nhiên nếu như chọn **[Nhẫn đính hôn](http://gnj.vn/danh-muc/Nhan-nu-218.html)** thì cũng nên như vậy.
 
 ![Nhẫn đính hôn](https://7b34349372dce703f3043e29e7168380bf2a7c83-www.googledrive.com/host/0B0xPSq8n-UDgX2M1al82NlNmTzA/nhan-dinh-hon-N52.jpg)
 
